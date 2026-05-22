@@ -1,0 +1,7 @@
+﻿Communicate with the guide;               Completed;            50
+Kill the first slime;                     Active;               100
+Kill the King of Slimes;                  Active;               200
+Enter the second area;                    Locked;               250
+Open the door of the basement;            Locked;               300
+Use the key to open the final room;       Locked;               0
+Kill Dragon;                              Locked;               1000
